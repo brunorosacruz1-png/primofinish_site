@@ -1,0 +1,18 @@
+PRIMO FINISH WEBSITE
+Upload these files yourself
+
+Unzip this folder. Upload ALL of these into your website folder
+(usually called public_html). Upload the files, not the zip.
+
+  index.html          the page
+  site.js             menu, questions, and quote form
+  favicon.svg         small browser icon
+  assets/             the styling (keep this folder)
+  images/             logo and photos (keep this folder)
+
+If your domain already has a website, do not replace that index.html.
+Create a new folder, for example public_html/repairs, and upload into it.
+The page will then be: yourdomain.com.au/repairs/
+
+Quote form: opens the visitor's email to admin@primofinish.com.au
+Phone on the page: 0402 223 391
