@@ -1,0 +1,3 @@
+Upload everything inside this folder to the public folder of your website (often called public_html).
+Do not upload the zip itself. After uploading, open your domain and you should see the Primo Finish site.
+The estimate form emails admin@primofinish.com.au. The first time someone uses it, FormSubmit may ask you to confirm that email address.
